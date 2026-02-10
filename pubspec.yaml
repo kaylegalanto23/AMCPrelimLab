@@ -1,0 +1,39 @@
+name: chatbot
+description: "AI Assistant App."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI & Icons
+  cupertino_icons: ^1.0.8
+
+  # HTTP & API
+  http: ^1.6.0
+
+  # Internationalization & Date/Time
+  intl: ^0.20.2
+
+  # Chat Features
+  emoji_picker_flutter: ^4.4.0
+
+  # State Management & Preferences
+  shared_preferences: ^2.2.2
+
+  # Gemini AI
+  flutter_gemini: ^3.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  # Removed fonts section
